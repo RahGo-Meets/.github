@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24304A,50:2C3854,100:C65A22&height=180&section=header" />
 
-<img src="./assets/rahgo-mark.svg" width="110" alt="RahGo Meets" />
+<img src="https://avatars.githubusercontent.com/u/373534258?s=200&v=4g" width="110" alt="RahGo Meets" />
 
 # R A H G O &nbsp; M E E T S
 
