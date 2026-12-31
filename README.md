@@ -142,7 +142,7 @@ Human experience is why we exist.
 
 <br /><br />
 
-<img src="./assets/rahgo-mark.svg" width="42" />
+<img src="https://avatars.githubusercontent.com/u/373534258?s=200&v=4" width="42" />
 
 <sub>© 2026 RahGo Meets</sub>
 
